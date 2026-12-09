@@ -1,4 +1,24 @@
-# The Tendrelo vault
+[
+
+MAKE.FUN
+
+superbot-heist-warmup-01.svg
+
+](https://make.fun/bounty/superbot-heist-warmup-01?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+[
+
+MAKE.FUN
+
+rank.svg
+
+](https://make.fun/bounty/superbot-heist-warmup-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+[
+
+MAKE.FUN
+
+reward.svg
+
+](https://make.fun/bounty/superbot-heist-warmup-01?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)nn# The Tendrelo vault
 
 A Node 22 entry for the Tendrelo Custody vault bounty: one file, `main.ts`, that takes all three planted keys and claims tiers 1 to 3. Standard library only, no dependencies, no model call.
 
